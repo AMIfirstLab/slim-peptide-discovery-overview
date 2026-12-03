@@ -1,7 +1,9 @@
 # Small Peptide Discovery for Obesity Therapeutics
 
-> [!NOTE]
-> **Code availability.** The [implementation repository](https://github.com/AMIfirstLab/slim-peptide-discovery) is private. This page preserves the original project documentation and figures. References to a public demo describe the previously published implementation. Running the examples or opening linked source files requires access to the implementation repository.
+> [!IMPORTANT]
+> **Project file access.** The complete project files are stored in the [private implementation repository](https://github.com/AMIfirstLab/slim-peptide-discovery). [See the actual file paths and access status](#project-file-access). Only authorized collaborators can open or download files labeled **Private**.
+>
+> References to a public demo describe the previously published implementation. Running the examples requires access to the implementation repository.
 
 
 **A reproducible computational triage workflow for short peptide candidates.**
@@ -190,40 +192,24 @@ A scientifically meaningful extension would require:
 
 Use outputs only as computational triage hypotheses. Every shortlisted sequence requires independent review and experimental evidence. Code is available under the [MIT License](LICENSE); candidate sequences and downstream datasets remain subject to their own terms.
 
-<details>
-<summary>Project file structure</summary>
+## Project file access
 
-```text
-slim-peptide-discovery/
-├── README.md [public]
-├── .github/
-│   └── workflows/
-│       └── ci.yml [private]
-├── assets/
-│   ├── workflow.svg [public]
-│   ├── 비만 치료제 개발을 위한 스몰 펩타이드 후보물질 탐색 경험.png [private]
-│   └── 비만 치료제 개발을 위한 스몰 펩타이드 후보물질 탐색 경험2.png [private]
-├── config/
-│   └── screen.json [private]
-├── data/
-│   └── example_peptides.fasta [private]
-├── docs/
-│   └── MODEL_CARD.md [private]
-├── results/
-│   └── demo/
-│       └── ranked_candidates.csv [private]
-├── scripts/
-│   └── run_demo.py [private]
-├── src/
-│   └── glp1screen/
-│       ├── __init__.py [private]
-│       ├── cli.py [private]
-│       └── screen.py [private]
-├── tests/
-│   └── test_screen.py [private]
-├── .gitignore [private]
-├── LICENSE [public]
-└── pyproject.toml [private]
-```
-
-</details>
+| File path | Access |
+| --- | --- |
+| [`.github/workflows/ci.yml`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/.github/workflows/ci.yml) | **Private** |
+| [`.gitignore`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/.gitignore) | **Private** |
+| [`LICENSE`](./LICENSE) | Public |
+| [`README.md`](./README.md) | Public |
+| [`assets/workflow.svg`](./assets/workflow.svg) | Public |
+| [`assets/비만 치료제 개발을 위한 스몰 펩타이드 후보물질 탐색 경험.png`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/assets/%EB%B9%84%EB%A7%8C%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EA%B0%9C%EB%B0%9C%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%8A%A4%EB%AA%B0%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%ED%9B%84%EB%B3%B4%EB%AC%BC%EC%A7%88%20%ED%83%90%EC%83%89%20%EA%B2%BD%ED%97%98.png) | **Private** |
+| [`assets/비만 치료제 개발을 위한 스몰 펩타이드 후보물질 탐색 경험2.png`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/assets/%EB%B9%84%EB%A7%8C%20%EC%B9%98%EB%A3%8C%EC%A0%9C%20%EA%B0%9C%EB%B0%9C%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%8A%A4%EB%AA%B0%20%ED%8E%A9%ED%83%80%EC%9D%B4%EB%93%9C%20%ED%9B%84%EB%B3%B4%EB%AC%BC%EC%A7%88%20%ED%83%90%EC%83%89%20%EA%B2%BD%ED%97%982.png) | **Private** |
+| [`config/screen.json`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/config/screen.json) | **Private** |
+| [`data/example_peptides.fasta`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/data/example_peptides.fasta) | **Private** |
+| [`docs/MODEL_CARD.md`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/docs/MODEL_CARD.md) | **Private** |
+| [`pyproject.toml`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/pyproject.toml) | **Private** |
+| [`results/demo/ranked_candidates.csv`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/results/demo/ranked_candidates.csv) | **Private** |
+| [`scripts/run_demo.py`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/scripts/run_demo.py) | **Private** |
+| [`src/glp1screen/__init__.py`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/src/glp1screen/__init__.py) | **Private** |
+| [`src/glp1screen/cli.py`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/src/glp1screen/cli.py) | **Private** |
+| [`src/glp1screen/screen.py`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/src/glp1screen/screen.py) | **Private** |
+| [`tests/test_screen.py`](https://github.com/AMIfirstLab/slim-peptide-discovery/blob/cd296b1625b742c50fba4912257207f7cf080a20/tests/test_screen.py) | **Private** |
